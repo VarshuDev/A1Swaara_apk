@@ -1,24 +1,24 @@
 {
-    "version": "1.0.6",
-    "versionCode": 7,
+    "version": "1.0.7",
+    "versionCode": 8,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.6 - Live Jamming & Real-Time Sync Sovereignty",
-    "sizeBytes": 13568060,
-    "sizeLabel": "12.94 MB",
+    "title": "A1 Swaara v1.0.7 - Play Store-Style Background Auto-Update & Delta OTA",
+    "sizeBytes": 13584525,
+    "sizeLabel": "12.96 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "c9d708a3d7f46cc5d773d257eca27266fc8d3eba72f25cf04e82facb7001a617",
-    "changelog": "- Live Jamming Sovereignty: Migrated group listening sessions to Firebase Firestore for bulletproof zero-downtime synchronization\n- Guest & Anonymous Hosting: Unlocked full Jam creation and joining for all users without forced sign-in hurdles\n- Instant Playback Lockstep: Sub-second latency synchronization with drift auto-correction and real-time seek tracking\n- Democratic Queue & Dedications: Live real-time voting, dedication marquee, and animated vibes persisted directly across all listeners\n- Home Screen Live Banner: Seamless session status banner with direct entry to the live studio turntable",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/A1_Swaara_v1.0.6.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/main/A1_Swaara_v1.0.6.apk",
+    "sha256": "3b5abedc5c8336366a2d6c84e2d0507f9b522fcf0d5052b89e185a339fd724f1",
+    "changelog": "- Dual-Track Sovereign OTA System: Supports both Play Store-style background auto-updates and classic direct GitHub full APK downloads\n- Binary Delta Patching: Reconstructs new releases directly on-device from base.apk, cutting future update downloads by up to 65-85%\n- Android 12+ Silent Self-Updates: Background PackageInstaller sessions apply updates seamlessly without repetitive installer prompts\n- Autonomous Background Worker: Scheduled WorkManager OTA checks on unmetered Wi-Fi & healthy battery\n- Granular Settings Controls: Toggle Background Auto-Updates, Wi-Fi Only mode, and Silent Install permission inside Settings -> About",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/A1_Swaara_v1.0.7.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/main/A1_Swaara_v1.0.7.apk",
     "patches": [
         {
-            "fromVersionCode": 6,
-            "fromVersion": "1.0.5",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/patches/patch_v6_to_v7.patch",
-            "patchSha256": "e1e3b0da07f9eda8cadbd24688542cf6fb5d5d926e8c0ea066ccff56ff7ae763",
-            "patchSizeBytes": 4882443,
-            "patchSizeLabel": "4.66 MB"
+            "fromVersionCode": 7,
+            "fromVersion": "1.0.6",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/patches/patch_v7_to_v8.patch",
+            "patchSha256": "63d71033dcc2d5eccd25d2919a4b65b820fb6049b8ec164b6f7907d29c582edf",
+            "patchSizeBytes": 4915217,
+            "patchSizeLabel": "4.69 MB"
         }
     ]
 }
