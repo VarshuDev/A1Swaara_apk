@@ -2,8 +2,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Latest_Release-v1.0.7-FF2DAA?style=for-the-badge" alt="v1.0.7" />
-  <img src="https://img.shields.io/badge/Audio-320_kbps_Lossless-20CFFF?style=for-the-badge" alt="Audio" />
+  <img src="https://img.shields.io/badge/Latest_Release-v1.0.8-FF335E?style=for-the-badge" alt="v1.0.8" />
+  <img src="https://img.shields.io/badge/Theme-Christmas_Edition-FFD166?style=for-the-badge" alt="Christmas Edition" />
   <img src="https://img.shields.io/badge/Author-VarshuDev-7F52FF?style=for-the-badge&logo=github&logoColor=white" alt="Author" />
 </p>
 
@@ -15,7 +15,8 @@ Official standalone distribution repository for **A1 Swaara** Android APK packag
 
 | Release | Version Code | Package Size | Status | Direct Download | SHA256 Checksum |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **v1.0.7** | `8` | **12.96 MB** | 🟢 **Latest** | [Download APK](A1_Swaara_v1.0.7.apk) | `3b5abedc5c8336366a2d6c84e2d0507f9b522fcf0d5052b89e185a339fd724f1` |
+| **v1.0.8** | `9` | **12.96 MB** | 🎄 **Latest** | [Download APK](A1_Swaara_v1.0.8.apk) | `9c79127fb36e95c0ac8f49822884fa01b403b7a1877f2a19f8b043accfd75741` |
+| **v1.0.7** | `8` | 12.96 MB | ⚪ Archived | [Download APK](A1_Swaara_v1.0.7.apk) | `3b5abedc5c8336366a2d6c84e2d0507f9b522fcf0d5052b89e185a339fd724f1` |
 | **v1.0.6** | `7` | 12.94 MB | ⚪ Archived | [Download APK](A1_Swaara_v1.0.6.apk) | `c9d708a3d7f46cc5d773d257eca27266fc8d3eba72f25cf04e82facb7001a617` |
 | **v1.0.5** | `6` | 12.94 MB | ⚪ Archived | [Download APK](A1_Swaara_v1.0.5.apk) | `86e5c2fac2b7e32f46b981837a5bf53692a06afb83e5c79ecc714bfa6b31a0ba` |
 | **v1.0.4** | `5` | 12.84 MB | ⚪ Archived | [Download APK](A1_Swaara_v1.0.4.apk) | `2ab0e8c35630271d801d730b75b578bc141f4073e6ef2839537abc40d950abd5` |
@@ -29,22 +30,12 @@ Official standalone distribution repository for **A1 Swaara** Android APK packag
 
 ---
 
-## ⚡ What's New in v1.0.7
+## 🎄 What's New in v1.0.8 (Christmas Winter Edition)
 
-- **Dual-Track Sovereign OTA System**: Supports both Play Store-style background auto-updates and classic direct GitHub full APK downloads.
-- **Binary Delta Patching (`SWAARADIFF1`)**: Downloads compact binary diff patches instead of the full APK for future updates, reconstructing bit-exact packages on device with SHA-256 verification.
-- **Android 12+ Silent Self-Updates**: Uses native `PackageInstaller` sessions (`USER_ACTION_NOT_REQUIRED`) to apply background updates without intrusive popups.
-- **Autonomous Background Worker**: Periodic WorkManager checks constrained to unmetered Wi-Fi & healthy battery.
-- **OTA Settings Controls**: Configure Background Auto-Updates, Wi-Fi Only mode, and Silent Install permission directly in **Settings → About**.
-
----
-
-## 📲 Installation Guide
-
-1. Download [`A1_Swaara_v1.0.7.apk`](A1_Swaara_v1.0.7.apk) to your Android device (required once to enable background delta updates for `v1.0.8+`).
-2. Tap the downloaded file to install.
-3. In **A1 Swaara → Settings → About → Background Auto-Update (OTA)**, tap **Silent Install Permission** once to enable hands-free background updates on Android 12+.
-4. Enjoy automatic delta updates on all future releases!
+- **60 FPS Ambient Snowfall Overlay**: Smooth pointer-transparent snowfall with gentle horizontal sway and subtle holiday aurora glow.
+- **Twinkling Holiday String Lights**: Animated festive festoon garland divider beneath the Home Screen header.
+- **Winter Wonderland Mix Card**: Rich crimson-and-pine velvet hero card with gold-shimmer border, animated Christmas tree vector emblem, snow toggle, and 1-tap Holiday Mix launch.
+- **Delta OTA Update (`4.68 MB`)**: Devices already on **v1.0.7** automatically receive this update via the compact delta patch instead of downloading the full 12.96 MB APK!
 
 ---
 
@@ -53,8 +44,8 @@ Official standalone distribution repository for **A1 Swaara** Android APK packag
 You can verify package integrity via PowerShell or terminal:
 
 ```bash
-sha256sum A1_Swaara_v1.0.7.apk
-# Expected: 3b5abedc5c8336366a2d6c84e2d0507f9b522fcf0d5052b89e185a339fd724f1
+sha256sum A1_Swaara_v1.0.8.apk
+# Expected: 9c79127fb36e95c0ac8f49822884fa01b403b7a1877f2a19f8b043accfd75741
 ```
 
 ---

@@ -1,24 +1,24 @@
 {
-    "version": "1.0.7",
-    "versionCode": 8,
+    "version": "1.0.8",
+    "versionCode": 9,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.7 - Play Store-Style Background Auto-Update & Delta OTA",
-    "sizeBytes": 13584525,
+    "title": "A1 Swaara v1.0.8 - Christmas Winter Edition & Delta OTA Test",
+    "sizeBytes": 13584521,
     "sizeLabel": "12.96 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "3b5abedc5c8336366a2d6c84e2d0507f9b522fcf0d5052b89e185a339fd724f1",
-    "changelog": "- Dual-Track Sovereign OTA System: Supports both Play Store-style background auto-updates and classic direct GitHub full APK downloads\n- Binary Delta Patching: Reconstructs new releases directly on-device from base.apk, cutting future update downloads by up to 65-85%\n- Android 12+ Silent Self-Updates: Background PackageInstaller sessions apply updates seamlessly without repetitive installer prompts\n- Autonomous Background Worker: Scheduled WorkManager OTA checks on unmetered Wi-Fi & healthy battery\n- Granular Settings Controls: Toggle Background Auto-Updates, Wi-Fi Only mode, and Silent Install permission inside Settings -> About",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/A1_Swaara_v1.0.7.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/main/A1_Swaara_v1.0.7.apk",
+    "sha256": "9c79127fb36e95c0ac8f49822884fa01b403b7a1877f2a19f8b043accfd75741",
+    "changelog": "- Christmas Winter Edition Home Screen: 60fps ambient snowfall overlay, cozy northern-lights header aura, and twinkling holiday string lights\n- Interactive Winter Wonderland Mix Card: Animated gold-shimmer card with glowing Christmas tree vector art & 1-tap Holiday Classics mix\n- Snowfall Toggle: Instantly toggle Calm vs Snow On directly on the holiday card\n- Delivered via Dual-Track Delta OTA: Devices on v1.0.7 download only the 4.68 MB delta patch instead of the full 12.96 MB APK",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/A1_Swaara_v1.0.8.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/main/A1_Swaara_v1.0.8.apk",
     "patches": [
         {
-            "fromVersionCode": 7,
-            "fromVersion": "1.0.6",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/patches/patch_v7_to_v8.patch",
-            "patchSha256": "63d71033dcc2d5eccd25d2919a4b65b820fb6049b8ec164b6f7907d29c582edf",
-            "patchSizeBytes": 4915217,
-            "patchSizeLabel": "4.69 MB"
+            "fromVersionCode": 8,
+            "fromVersion": "1.0.7",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/patches/patch_v8_to_v9.patch",
+            "patchSha256": "7243b09d26827a448c442625304a34adcb647a70d26266179dea662f94414ad1",
+            "patchSizeBytes": 4907225,
+            "patchSizeLabel": "4.68 MB"
         }
     ]
 }
