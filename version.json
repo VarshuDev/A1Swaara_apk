@@ -3,12 +3,12 @@
     "versionCode": 9,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.8 - Christmas Winter Edition & Delta OTA Test",
-    "sizeBytes": 13584521,
-    "sizeLabel": "12.96 MB",
+    "title": "A1 Swaara v1.0.8 - Christmas Winter Edition & Zero-Popup Delta OTA",
+    "sizeBytes": 13600917,
+    "sizeLabel": "12.97 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "9c79127fb36e95c0ac8f49822884fa01b403b7a1877f2a19f8b043accfd75741",
-    "changelog": "- Christmas Winter Edition Home Screen: 60fps ambient snowfall overlay, cozy northern-lights header aura, and twinkling holiday string lights\n- Interactive Winter Wonderland Mix Card: Animated gold-shimmer card with glowing Christmas tree vector art & 1-tap Holiday Classics mix\n- Snowfall Toggle: Instantly toggle Calm vs Snow On directly on the holiday card\n- Delivered via Dual-Track Delta OTA: Devices on v1.0.7 download only the 4.68 MB delta patch instead of the full 12.96 MB APK",
+    "sha256": "217ab6d1d66001271203063965b19538e995d318af68d3b99bdd78c6d23708f0",
+    "changelog": "- Christmas Winter Edition Home Screen: 60fps ambient snowfall overlay, cozy northern-lights header aura, and twinkling holiday string lights\n- Interactive Winter Wonderland Mix Card: Animated gold-shimmer card with glowing Christmas tree vector art & 1-tap Holiday Classics mix\n- Snowfall Toggle: Instantly toggle Calm vs Snow On directly on the holiday card\n- Zero-Popup Play Store-Style Auto-Update: Future updates download compact delta patches silently in the background without interrupting popups",
     "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/A1_Swaara_v1.0.8.apk",
     "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/main/A1_Swaara_v1.0.8.apk",
     "patches": [
@@ -16,8 +16,8 @@
             "fromVersionCode": 8,
             "fromVersion": "1.0.7",
             "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/patches/patch_v8_to_v9.patch",
-            "patchSha256": "7243b09d26827a448c442625304a34adcb647a70d26266179dea662f94414ad1",
-            "patchSizeBytes": 4907225,
+            "patchSha256": "4bcf0d092d0b9da2f139d6768c378ea5d115a23979a3669aa35142dd28a38491",
+            "patchSizeBytes": 4910209,
             "patchSizeLabel": "4.68 MB"
         }
     ]
