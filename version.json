@@ -4,10 +4,10 @@
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
     "title": "A1 Swaara v1.0.8 (Beta) - Christmas Winter Edition",
-    "sizeBytes": 13600919,
+    "sizeBytes": 13600921,
     "sizeLabel": "12.97 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "60006e2d4577c1da087f8cd2d62dffa8244bc7cd4a050dbf575c791a78cc2a86",
+    "sha256": "d42b24822ac0c5b96b58f7e4b55761c5a83e15bbbf0626be80891470c777782c",
     "changelog": "- Christmas Winter Edition Home Screen: 60fps ambient snowfall overlay, cozy northern-lights header aura, and twinkling holiday string lights\n- Interactive Winter Wonderland Mix Card: Animated gold-shimmer card with glowing Christmas tree vector art & 1-tap Holiday Classics mix\n- Snowfall Toggle: Instantly toggle Calm vs Snow On directly on the holiday card\n- Private Beta OTA Test: Delivered silently via 4.69 MB delta patch from v1.0.7",
     "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.8.apk",
     "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.8.apk",
@@ -16,8 +16,8 @@
             "fromVersionCode": 8,
             "fromVersion": "1.0.7",
             "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v8_to_v9.patch",
-            "patchSha256": "ef8848ba03a106818498db77961b9620f259c7075126bf2ff0b75f73f37e093c",
-            "patchSizeBytes": 4915753,
+            "patchSha256": "dff67a2d1f70b5a9bdd05f33cf2cb8885b9a4abbf7d64324c0045ec39dc56ec2",
+            "patchSizeBytes": 4916341,
             "patchSizeLabel": "4.69 MB"
         }
     ]
