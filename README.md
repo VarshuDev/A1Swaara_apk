@@ -7,6 +7,14 @@
   <img src="https://img.shields.io/badge/Author-VarshuDev-7F52FF?style=for-the-badge&logo=github&logoColor=white" alt="Author" />
 </p>
 
+<p align="center">
+
+[![Domain by devs.li](https://devs.li/badge.svg)](https://swaara.devs.li)
+
+</p>
+
+- **Official Website**: [https://swaara.devs.li](https://swaara.devs.li)
+
 Official standalone distribution repository for **A1 Swaara** Android APK packages & Delta OTA patches.
 
 ---
