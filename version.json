@@ -4,10 +4,10 @@
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
     "title": "A1 Swaara v1.0.7 - Play Store-Style Background Auto-Update & Delta OTA",
-    "sizeBytes": 13584522,
-    "sizeLabel": "12.96 MB",
+    "sizeBytes": 13600909,
+    "sizeLabel": "12.97 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "3649292b829619d7742f15626a0453d278226a92e75d4bd7ddebd7678c5d5f8a",
+    "sha256": "4cf48af5212fbdcb07f638635a423695af927322b21cb8d40bbd574e54f4d3c5",
     "changelog": "- Dual-Track Sovereign OTA System: Supports both Play Store-style background auto-updates and classic direct GitHub full APK downloads\n- Binary Delta Patching: Reconstructs new releases directly on-device from base.apk, cutting future update downloads by up to 65-85%\n- Android 12+ Silent Self-Updates: Background PackageInstaller sessions apply updates seamlessly without repetitive installer prompts\n- Autonomous Background Worker: Scheduled WorkManager OTA checks on unmetered Wi-Fi & healthy battery\n- Granular Settings Controls: Toggle Background Auto-Updates, Wi-Fi Only mode, and Silent Install permission inside Settings -> About",
     "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/A1_Swaara_v1.0.7.apk",
     "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/main/A1_Swaara_v1.0.7.apk",
@@ -16,9 +16,9 @@
             "fromVersionCode": 7,
             "fromVersion": "1.0.6",
             "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/patches/patch_v7_to_v8.patch",
-            "patchSha256": "1b9472207b15fabbe95be6d38939ebde252819f84dd08a28be4806e53c5edaaf",
-            "patchSizeBytes": 4919305,
-            "patchSizeLabel": "4.69 MB"
+            "patchSha256": "747789c1ed6f02c8e24e8b1c12d8b6e4f823b5d2918e3a2b700a0ce292074e2c",
+            "patchSizeBytes": 4927472,
+            "patchSizeLabel": "4.70 MB"
         }
     ]
 }

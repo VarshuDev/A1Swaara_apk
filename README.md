@@ -15,7 +15,7 @@ Official standalone distribution repository for **A1 Swaara** Android APK packag
 
 | Release | Version Code | Package Size | Status | Direct Download | SHA256 Checksum |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **v1.0.7** | `8` | **12.96 MB** | 🟢 **Latest** | [Download APK](A1_Swaara_v1.0.7.apk) | `3649292b829619d7742f15626a0453d278226a92e75d4bd7ddebd7678c5d5f8a` |
+| **v1.0.7** | `8` | **12.97 MB** | 🟢 **Latest** | [Download APK](A1_Swaara_v1.0.7.apk) | `4cf48af5212fbdcb07f638635a423695af927322b21cb8d40bbd574e54f4d3c5` |
 | **v1.0.6** | `7` | 12.94 MB | ⚪ Archived | [Download APK](A1_Swaara_v1.0.6.apk) | `c9d708a3d7f46cc5d773d257eca27266fc8d3eba72f25cf04e82facb7001a617` |
 | **v1.0.5** | `6` | 12.94 MB | ⚪ Archived | [Download APK](A1_Swaara_v1.0.5.apk) | `86e5c2fac2b7e32f46b981837a5bf53692a06afb83e5c79ecc714bfa6b31a0ba` |
 | **v1.0.4** | `5` | 12.84 MB | ⚪ Archived | [Download APK](A1_Swaara_v1.0.4.apk) | `2ab0e8c35630271d801d730b75b578bc141f4073e6ef2839537abc40d950abd5` |
@@ -54,7 +54,7 @@ You can verify package integrity via PowerShell or terminal:
 
 ```bash
 sha256sum A1_Swaara_v1.0.7.apk
-# Expected: 3649292b829619d7742f15626a0453d278226a92e75d4bd7ddebd7678c5d5f8a
+# Expected: 4cf48af5212fbdcb07f638635a423695af927322b21cb8d40bbd574e54f4d3c5
 ```
 
 ---
