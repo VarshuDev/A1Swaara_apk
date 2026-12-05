@@ -1,24 +1,24 @@
 {
-    "version": "1.0.9",
-    "versionCode": 10,
+    "version": "1.0.10",
+    "versionCode": 11,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.9 (Beta) - Swaara Wrap Edition",
-    "sizeBytes": 13666446,
-    "sizeLabel": "13.03 MB",
+    "title": "A1 Swaara v1.0.10 (Beta) - Velvet Holiday, Player & IG Wrap",
+    "sizeBytes": 13762642,
+    "sizeLabel": "13.13 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "2f91fa316cc776d2cb83ac390b3fef63b86b64165cadb8928383d5869502eb72",
-    "changelog": "- Swaara Wrap 2026: 7-slide kinetic story experience powered by real local playback, artist affinity, peak hours, Hi-Res lossless ratio & streaks\n- Universal 7-Day Home Hero Banner & Permanent Profile Entry: Automatically shows Global Community Wrap stats (trending charts & top listeners leaderboard) for new or low-history listeners\n- Live Track Preview, Save Top Tracks Playlist & 4 Switchable 1080x1920 Share Card Editions (Save to Gallery / Share PNG)\n- Expanded Local Event History Retention (up to 25,000 playback events) & Beta OTA Delivery via 4.75 MB delta patch from v1.0.8",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.9.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.9.apk",
+    "sha256": "c658b55a6ef76685868f166788ccd5760138211e5ddab31a35ad60e10c238b6e",
+    "changelog": "- Velvet Holiday Edition: Festive app icon with custom Velvet Crimson Hat & Editorial Holiday Classics Mix\n- Redesigned Flagship Now Playing: Weightless top bar, interactive waveform scrub bar, clean 5-tool action dock & spring-scaled cover art\n- Live Jam Fixes: Partial Firestore field masks prevent room resets, guest/open Jam creation without mandatory sign-in wall & continuous background playback lockstep sync\n- Swaara Wrap Instagram Story Export: 1-tap Share to Instagram Story on any Wrap slide or the 1080x1920 Collector Poster (with edition gradient backdrop & fallback share sheet)\n- Immediate Auto-Download OTA & Local Patch Server: Foreground auto-staging + Tier 0 LAN/USB local server support (`local_ota_server.py`) via Settings -> About",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.10.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.10.apk",
     "patches": [
         {
-            "fromVersionCode": 9,
-            "fromVersion": "1.0.8",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v10.patch",
-            "patchSha256": "3726c99553d0d7cb0c5bb148cb709eee63ae00101d5c5068a7f691b94fea1f46",
-            "patchSizeBytes": 4981111,
-            "patchSizeLabel": "4.75 MB"
+            "fromVersionCode": 10,
+            "fromVersion": "1.0.9",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v10_to_v11.patch",
+            "patchSha256": "8430bc9a1728ee6e9ff9146545a720e9f0fe03d9bdfaed97180d0a4b3b147131",
+            "patchSizeBytes": 5328404,
+            "patchSizeLabel": "5.08 MB"
         }
     ]
 }
