@@ -1,24 +1,24 @@
 {
-    "version": "1.0.8",
-    "versionCode": 9,
+    "version": "1.0.9",
+    "versionCode": 10,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.8 (Beta) - Christmas Winter Edition",
-    "sizeBytes": 13600921,
-    "sizeLabel": "12.97 MB",
+    "title": "A1 Swaara v1.0.9 (Beta) - Swaara Wrap Edition",
+    "sizeBytes": 13666446,
+    "sizeLabel": "13.03 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "d42b24822ac0c5b96b58f7e4b55761c5a83e15bbbf0626be80891470c777782c",
-    "changelog": "- Christmas Winter Edition Home Screen: 60fps ambient snowfall overlay, cozy northern-lights header aura, and twinkling holiday string lights\n- Interactive Winter Wonderland Mix Card: Animated gold-shimmer card with glowing Christmas tree vector art & 1-tap Holiday Classics mix\n- Snowfall Toggle: Instantly toggle Calm vs Snow On directly on the holiday card\n- Private Beta OTA Test: Delivered silently via 4.69 MB delta patch from v1.0.7",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.8.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.8.apk",
+    "sha256": "2f91fa316cc776d2cb83ac390b3fef63b86b64165cadb8928383d5869502eb72",
+    "changelog": "- Swaara Wrap 2026: 7-slide kinetic story experience powered by real local playback, artist affinity, peak hours, Hi-Res lossless ratio & streaks\n- Universal 7-Day Home Hero Banner & Permanent Profile Entry: Automatically shows Global Community Wrap stats (trending charts & top listeners leaderboard) for new or low-history listeners\n- Live Track Preview, Save Top Tracks Playlist & 4 Switchable 1080x1920 Share Card Editions (Save to Gallery / Share PNG)\n- Expanded Local Event History Retention (up to 25,000 playback events) & Beta OTA Delivery via 4.75 MB delta patch from v1.0.8",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.9.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.9.apk",
     "patches": [
         {
-            "fromVersionCode": 8,
-            "fromVersion": "1.0.7",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v8_to_v9.patch",
-            "patchSha256": "dff67a2d1f70b5a9bdd05f33cf2cb8885b9a4abbf7d64324c0045ec39dc56ec2",
-            "patchSizeBytes": 4916341,
-            "patchSizeLabel": "4.69 MB"
+            "fromVersionCode": 9,
+            "fromVersion": "1.0.8",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v10.patch",
+            "patchSha256": "3726c99553d0d7cb0c5bb148cb709eee63ae00101d5c5068a7f691b94fea1f46",
+            "patchSizeBytes": 4981111,
+            "patchSizeLabel": "4.75 MB"
         }
     ]
 }
