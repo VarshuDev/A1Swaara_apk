@@ -1,24 +1,24 @@
 {
-    "version": "1.0.7",
-    "versionCode": 8,
+    "version": "1.0.8",
+    "versionCode": 9,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.7 - Play Store-Style Background Auto-Update & Delta OTA",
-    "sizeBytes": 13600909,
-    "sizeLabel": "12.97 MB",
+    "title": "A1 Swaara v1.0.8 - Swaara Wrap 2026, Velvet Holiday & Player Overhaul",
+    "sizeBytes": 14431174,
+    "sizeLabel": "13.76 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "4cf48af5212fbdcb07f638635a423695af927322b21cb8d40bbd574e54f4d3c5",
-    "changelog": "- Dual-Track Sovereign OTA System: Supports both Play Store-style background auto-updates and classic direct GitHub full APK downloads\n- Binary Delta Patching: Reconstructs new releases directly on-device from base.apk, cutting future update downloads by up to 65-85%\n- Android 12+ Silent Self-Updates: Background PackageInstaller sessions apply updates seamlessly without repetitive installer prompts\n- Autonomous Background Worker: Scheduled WorkManager OTA checks on unmetered Wi-Fi & healthy battery\n- Granular Settings Controls: Toggle Background Auto-Updates, Wi-Fi Only mode, and Silent Install permission inside Settings -> About",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/A1_Swaara_v1.0.7.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/main/A1_Swaara_v1.0.7.apk",
+    "sha256": "01e3f2d80fd37c82171036c66a71692f18e4601a41d5d414028277cb13af63c7",
+    "changelog": "- Swaara Wrap 2026 (13-Slide Full-Screen Story Experience): Features Varshan Studio Opener, classic Welcome / Every Listener Global Wrap, Minutes Listened, Top Artists & Tracks, Roast/Funny/Sad Packs, 12 Desi Meme Templates (+ Custom Photo & Track Cover modes), Audio Aura, Center-Aligned Collector Poster & Concert Stage Outro Finale\n- Instagram Story & MP4 Audio Reel Export: 1-tap share to Instagram Stories or 7s H.264/AAC MP4 Audio Reels for Posters & Memes\n- Smooth Full-Screen & Auto-Play Fix: Hides Navigation Bar & Mini-Player across Wrap slides, adapts status bar ink on light themes, and keeps story auto-advance rock-solid across transitions\n- Velvet Holiday Edition & Player Overhaul: Festive app icon with custom Velvet Crimson Hat, Editorial Holiday Classics Mix, centered Now Playing & Live Jam headers, and uniform Library/Downloads/Profile alignments\n- Live Jam & OTA Upgrades: Partial Firestore field masks prevent room resets, guest Jam creation without sign-in wall, and immediate auto-download delta OTA updates",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/A1_Swaara_v1.0.8.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/main/A1_Swaara_v1.0.8.apk",
     "patches": [
         {
-            "fromVersionCode": 7,
-            "fromVersion": "1.0.6",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/patches/patch_v7_to_v8.patch",
-            "patchSha256": "747789c1ed6f02c8e24e8b1c12d8b6e4f823b5d2918e3a2b700a0ce292074e2c",
-            "patchSizeBytes": 4927472,
-            "patchSizeLabel": "4.70 MB"
+            "fromVersionCode": 8,
+            "fromVersion": "1.0.7",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/main/patches/patch_v8_to_v9.patch",
+            "patchSha256": "39b7c20d575e3faefba7cb1175060eab745d0b86fc4c7abefd787a331b25b528",
+            "patchSizeBytes": 6179039,
+            "patchSizeLabel": "5.89 MB"
         }
     ]
 }
