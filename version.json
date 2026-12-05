@@ -4,11 +4,11 @@
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
     "title": "A1 Swaara v1.0.10 (Beta) - Velvet Holiday, Player & Desi Meme Wrap",
-    "sizeBytes": 14414747,
+    "sizeBytes": 14414790,
     "sizeLabel": "13.75 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "9c0d89b75629430bbf01fb1e8a03dbd3d03180d52415b5db91ed4e985ad3076d",
-    "changelog": "- Velvet Holiday Edition: Festive app icon with custom Velvet Crimson Hat & Editorial Holiday Classics Mix\n- Auto-Show Swaara Wrap Until Seen in Full: Launches on open until you finish all 11 slides once, never force-showing again afterward\n- Expanded Swaara Wrap (11 Slides): Keeps all 8 classic slides & 4 Collector Posters intact while adding Funny Wrap (Comedy Awards), Sad Wrap (2 AM Feels Report), and Desi Meme Templates (12 iconic Indian memes with aligned 3-style cards: Wrapped, Post, Cinema)\n- Swaara Wrap Instagram Story Export: 1-tap Share to Instagram Story on any Wrap slide, 1080x1920 Collector Poster, or Desi Meme Card (with fallback share sheet)\n- Redesigned Flagship Now Playing Alignment: Dead-center top mode capsule, flush square cover art & metadata grid, interactive waveform scrub bar & balanced 5-tool dock\n- Live Jam Fixes & Auto-OTA: Partial Firestore field masks prevent room resets, guest Jam creation without mandatory sign-in wall, continuous playback lockstep sync, immediate auto-download OTA & Tier 0 LAN/USB server support",
+    "sha256": "8f169434060579756571a1e0d20b9007493d5a90fb3d8a1c530058214cbb9b64",
+    "changelog": "- Velvet Holiday Edition: Festive app icon with custom Velvet Crimson Hat & Editorial Holiday Classics Mix\n- Full-Screen Immersive Swaara Wrap & Auto-Show: Automatically launches on open until you complete all 11 slides once, hiding Mini-Player & Navigation Bar while viewing\n- Expanded Swaara Wrap (11 Slides) & Desi Meme Studio: Keeps all 8 classic slides & 4 Collector Posters intact while adding Funny Wrap, Sad Wrap, and Desi Meme Templates (12 Indian memes + Custom Gallery Photo + Track Cover Art in Wrapped/Post/Cinema styles)\n- Instagram Story & Audio MP4 Reel Export: 1-tap PNG Story or 7s H.264/AAC MP4 Audio Reel export for any Wrap Poster or Meme card\n- Flagship Alignment Overhaul: Centered Player & Live Jam headers, flush artwork/metadata/waveform grid, uniform Downloads/Library/Profile chrome\n- Live Jam Fixes & Auto-OTA: Partial Firestore field masks prevent room resets, guest Jam creation without sign-in wall, continuous playback sync, immediate auto-download OTA & Tier 0 LAN/USB server support",
     "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.10.apk",
     "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.10.apk",
     "patches": [
@@ -16,8 +16,8 @@
             "fromVersionCode": 10,
             "fromVersion": "1.0.9",
             "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v10_to_v11.patch",
-            "patchSha256": "7404284ef4e091cbcff13bf0cc1e5df1c3b76d1d6bf761f9215969a4fe7dfef1",
-            "patchSizeBytes": 6152736,
+            "patchSha256": "a1ad632fd22116e8f014256903e9dbfab963346327d7875e61d6f00e4a35b615",
+            "patchSizeBytes": 6157986,
             "patchSizeLabel": "5.87 MB"
         }
     ]
