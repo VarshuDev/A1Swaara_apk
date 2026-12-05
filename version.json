@@ -2,7 +2,7 @@
     "version": "1.0.8",
     "versionCode": 9,
     "minRequiredVersion": "1.0",
-    "forceUpdate": false,
+    "forceUpdate": true,
     "title": "A1 Swaara v1.0.8 - Swaara Wrap 2026, Velvet Holiday & Player Overhaul",
     "sizeBytes": 14431174,
     "sizeLabel": "13.76 MB",
