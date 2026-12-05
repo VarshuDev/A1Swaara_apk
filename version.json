@@ -3,12 +3,12 @@
     "versionCode": 11,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.10 (Beta) - Velvet Holiday, Player & IG Wrap",
-    "sizeBytes": 13762642,
-    "sizeLabel": "13.13 MB",
+    "title": "A1 Swaara v1.0.10 (Beta) - Velvet Holiday, Player & Desi Meme Wrap",
+    "sizeBytes": 14414749,
+    "sizeLabel": "13.75 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "c658b55a6ef76685868f166788ccd5760138211e5ddab31a35ad60e10c238b6e",
-    "changelog": "- Velvet Holiday Edition: Festive app icon with custom Velvet Crimson Hat & Editorial Holiday Classics Mix\n- Redesigned Flagship Now Playing: Weightless top bar, interactive waveform scrub bar, clean 5-tool action dock & spring-scaled cover art\n- Live Jam Fixes: Partial Firestore field masks prevent room resets, guest/open Jam creation without mandatory sign-in wall & continuous background playback lockstep sync\n- Swaara Wrap Instagram Story Export: 1-tap Share to Instagram Story on any Wrap slide or the 1080x1920 Collector Poster (with edition gradient backdrop & fallback share sheet)\n- Immediate Auto-Download OTA & Local Patch Server: Foreground auto-staging + Tier 0 LAN/USB local server support (`local_ota_server.py`) via Settings -> About",
+    "sha256": "58f18d0168635876a0653e8a7f7b9ef1ddf714ab3824a07939b0ba7a5415a057",
+    "changelog": "- Velvet Holiday Edition: Festive app icon with custom Velvet Crimson Hat & Editorial Holiday Classics Mix\n- Expanded Swaara Wrap (11 Slides): Keeps all 8 classic slides & 4 Collector Posters intact while adding Funny Wrap (Comedy Awards), Sad Wrap (2 AM Feels Report), and Desi Meme Templates (12 iconic Indian movie/show memes with 3 card styles: Wrapped, Post, Cinema)\n- Swaara Wrap Instagram Story Export: 1-tap Share to Instagram Story on any Wrap slide, 1080x1920 Collector Poster, or Desi Meme Card (with fallback share sheet)\n- Redesigned Flagship Now Playing: Weightless top bar, interactive waveform scrub bar, clean 5-tool action dock & spring-scaled cover art\n- Live Jam Fixes & Auto-OTA: Partial Firestore field masks prevent room resets, guest Jam creation without mandatory sign-in wall, continuous playback lockstep sync, immediate auto-download OTA & Tier 0 LAN/USB server support",
     "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.10.apk",
     "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.10.apk",
     "patches": [
@@ -16,9 +16,9 @@
             "fromVersionCode": 10,
             "fromVersion": "1.0.9",
             "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v10_to_v11.patch",
-            "patchSha256": "8430bc9a1728ee6e9ff9146545a720e9f0fe03d9bdfaed97180d0a4b3b147131",
-            "patchSizeBytes": 5328404,
-            "patchSizeLabel": "5.08 MB"
+            "patchSha256": "fe83e2862c954ff6e6118686e22f0e4d94cf246cc06bf91e6c8044a3767c82e2",
+            "patchSizeBytes": 6149477,
+            "patchSizeLabel": "5.86 MB"
         }
     ]
 }
