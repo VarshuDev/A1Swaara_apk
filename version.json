@@ -1,24 +1,24 @@
 {
-    "version": "1.0.10",
-    "versionCode": 11,
+    "version": "1.0.11",
+    "versionCode": 12,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.10 (Beta) - Velvet Holiday, Player & Desi Meme Wrap",
-    "sizeBytes": 14414790,
-    "sizeLabel": "13.75 MB",
+    "title": "A1 Swaara v1.0.11 (Beta) - Varshan Wrap Studio, Full-Screen & Story Fixes",
+    "sizeBytes": 14431172,
+    "sizeLabel": "13.76 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "8f169434060579756571a1e0d20b9007493d5a90fb3d8a1c530058214cbb9b64",
-    "changelog": "- Velvet Holiday Edition: Festive app icon with custom Velvet Crimson Hat & Editorial Holiday Classics Mix\n- Full-Screen Immersive Swaara Wrap & Auto-Show: Automatically launches on open until you complete all 11 slides once, hiding Mini-Player & Navigation Bar while viewing\n- Expanded Swaara Wrap (11 Slides) & Desi Meme Studio: Keeps all 8 classic slides & 4 Collector Posters intact while adding Funny Wrap, Sad Wrap, and Desi Meme Templates (12 Indian memes + Custom Gallery Photo + Track Cover Art in Wrapped/Post/Cinema styles)\n- Instagram Story & Audio MP4 Reel Export: 1-tap PNG Story or 7s H.264/AAC MP4 Audio Reel export for any Wrap Poster or Meme card\n- Flagship Alignment Overhaul: Centered Player & Live Jam headers, flush artwork/metadata/waveform grid, uniform Downloads/Library/Profile chrome\n- Live Jam Fixes & Auto-OTA: Partial Firestore field masks prevent room resets, guest Jam creation without sign-in wall, continuous playback sync, immediate auto-download OTA & Tier 0 LAN/USB server support",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.10.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.10.apk",
+    "sha256": "1012fb2b399009f483d1e5c180d60e82590d0c9bbccec1d655c20490d711cb79",
+    "changelog": "- Varshan Intro & Concert Stage Outro Finale (12 Slides): 3D hyperspace tunnel, rotating wireframe A1 audio sphere, holographic Varshan credit capsule, plus Concert Finale with 3D synthwave grid, spotlights, 36-bar radial vinyl spectrum & laser-bordered Varshan signature plate\n- Auto-Play Story Advance Fix: Keyed story auto-timer on settledPage so transitions never freeze halfway between slides\n- True Full-Screen Immersive Wrap + Light Status Ink: Properly hides Bottom Navigation Bar & Mini-Player across all Wrap slides and adapts status bar icons on bright themes\n- Slide 10 Collector Poster & Slide 8 Desi Meme Redesign: Center-aligned collector card, mood-reactive spotlight backdrops, ambient scene fill removing black pillarboxes, and matching 1080x1920 Story/Reel exports",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.11.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.11.apk",
     "patches": [
         {
-            "fromVersionCode": 10,
-            "fromVersion": "1.0.9",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v10_to_v11.patch",
-            "patchSha256": "a1ad632fd22116e8f014256903e9dbfab963346327d7875e61d6f00e4a35b615",
-            "patchSizeBytes": 6157986,
-            "patchSizeLabel": "5.87 MB"
+            "fromVersionCode": 11,
+            "fromVersion": "1.0.10",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v11_to_v12.patch",
+            "patchSha256": "12929fd90f6aee8a3720643d341ba38a3e61a56d60c8f7cd9a85e78b4cd4fd8f",
+            "patchSizeBytes": 4872953,
+            "patchSizeLabel": "4.65 MB"
         }
     ]
 }
