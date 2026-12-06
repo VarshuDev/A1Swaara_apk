@@ -1,24 +1,32 @@
 {
-    "version": "1.0.11",
-    "versionCode": 12,
+    "version": "1.0.12",
+    "versionCode": 13,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.11 (Beta) - Varshan Wrap Studio, Full-Screen & Story Fixes",
-    "sizeBytes": 14431172,
-    "sizeLabel": "13.76 MB",
+    "title": "A1 Swaara v1.0.12 (Beta) - 3D Stage Tilt, DJ Auto-Blend, Hook Clipper, Time Capsule & Guess Game",
+    "sizeBytes": 14497727,
+    "sizeLabel": "13.83 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "1012fb2b399009f483d1e5c180d60e82590d0c9bbccec1d655c20490d711cb79",
-    "changelog": "- Varshan Intro & Concert Stage Outro Finale (12 Slides): 3D hyperspace tunnel, rotating wireframe A1 audio sphere, holographic Varshan credit capsule, plus Concert Finale with 3D synthwave grid, spotlights, 36-bar radial vinyl spectrum & laser-bordered Varshan signature plate\n- Auto-Play Story Advance Fix: Keyed story auto-timer on settledPage so transitions never freeze halfway between slides\n- True Full-Screen Immersive Wrap + Light Status Ink: Properly hides Bottom Navigation Bar & Mini-Player across all Wrap slides and adapts status bar icons on bright themes\n- Slide 10 Collector Poster & Slide 8 Desi Meme Redesign: Center-aligned collector card, mood-reactive spotlight backdrops, ambient scene fill removing black pillarboxes, and matching 1080x1920 Story/Reel exports",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.11.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.11.apk",
+    "sha256": "f166c02a53070610c4bf94b3f31f026d99aa03178b14ac838daea0a5496d7b8b",
+    "changelog": "- 3D Stage Tilt Soundstage: Gyroscope roll/pitch drives dynamic 3D virtualizer width & subtle artwork parallax inside Now Playing\n- Live DJ Auto-Blend: Beat-friendly crossfade engine with progressive 60 Hz sub-bass ducking, subtle tempo nudge, and one-tap DJ Blender controls in Studio Effects\n- Steal the Exact Vibe & Jam Bursts: Copy any trending Pulse track's or Jam host's exact Speed, Pitch, Reverb, EQ & Tube Warmth preset in 1 tap (+ Restore Sound), plus Fire/Boom/Bass/Vibe/Feels emoji bursts\n- 15s Hook Clipper & Story Studio (3 Art Directions): Dual-marker waveform selector, non-stop A-B hook looping banner on Now Playing, and 9:16 synced-lyric MP4 exports across Celluloid, Paper Sleeve & Side B styles\n- Secret Song Time Capsule: Lock a song + hidden note behind a Future Date, Play Count, or Listening Streak milestone with shareable CAPxxxx vault links\n- Guess the Song Mini-Game: 5-round 2s -> 4s -> 7s hook quiz from your Library or Live Jam queue",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.12.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.12.apk",
     "patches": [
         {
-            "fromVersionCode": 11,
-            "fromVersion": "1.0.10",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v11_to_v12.patch",
-            "patchSha256": "12929fd90f6aee8a3720643d341ba38a3e61a56d60c8f7cd9a85e78b4cd4fd8f",
-            "patchSizeBytes": 4872953,
-            "patchSizeLabel": "4.65 MB"
+            "fromVersionCode": 12,
+            "fromVersion": "1.0.11",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v12_to_v13.patch",
+            "patchSha256": "15c27b6c9bc89f33534870181262a73dc59e0d68be02b71f144e736cf775bb65",
+            "patchSizeBytes": 5178374,
+            "patchSizeLabel": "4.94 MB"
+        },
+        {
+            "fromVersionCode": 9,
+            "fromVersion": "1.0.8",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v13.patch",
+            "patchSha256": "d59b8a03cd2b48f505911344d37d13f2bae87fe1e5b7c1cc88c25187e1530a13",
+            "patchSizeBytes": 6234657,
+            "patchSizeLabel": "5.95 MB"
         }
     ]
 }
