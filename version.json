@@ -1,32 +1,32 @@
 {
-    "version": "1.0.12",
-    "versionCode": 13,
+    "version": "1.0.13",
+    "versionCode": 14,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.12 (Beta) - 3D Stage Tilt, DJ Auto-Blend, Hook Clipper, Time Capsule & Guess Game",
-    "sizeBytes": 14497727,
-    "sizeLabel": "13.83 MB",
+    "title": "A1 Swaara v1.0.13 (Beta) - Home Stage Overhaul, Interactive Feature Tour & UI Redesign",
+    "sizeBytes": 14514737,
+    "sizeLabel": "13.84 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "f166c02a53070610c4bf94b3f31f026d99aa03178b14ac838daea0a5496d7b8b",
-    "changelog": "- 3D Stage Tilt Soundstage: Gyroscope roll/pitch drives dynamic 3D virtualizer width & subtle artwork parallax inside Now Playing\n- Live DJ Auto-Blend: Beat-friendly crossfade engine with progressive 60 Hz sub-bass ducking, subtle tempo nudge, and one-tap DJ Blender controls in Studio Effects\n- Steal the Exact Vibe & Jam Bursts: Copy any trending Pulse track's or Jam host's exact Speed, Pitch, Reverb, EQ & Tube Warmth preset in 1 tap (+ Restore Sound), plus Fire/Boom/Bass/Vibe/Feels emoji bursts\n- 15s Hook Clipper & Story Studio (3 Art Directions): Dual-marker waveform selector, non-stop A-B hook looping banner on Now Playing, and 9:16 synced-lyric MP4 exports across Celluloid, Paper Sleeve & Side B styles\n- Secret Song Time Capsule: Lock a song + hidden note behind a Future Date, Play Count, or Listening Streak milestone with shareable CAPxxxx vault links\n- Guess the Song Mini-Game: 5-round 2s -> 4s -> 7s hook quiz from your Library or Live Jam queue",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.12.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.12.apk",
+    "sha256": "476e2121d4e67f85356d985b0d8c821d15489ce82b99ff176bfd9a889e26f0de",
+    "changelog": "- Home Stage Redesign: Living ambient artwork backdrop, frosted header actions (Sync, Notifications, Search), unified Music/Podcasts segmented bar with Live Jam/Leaderboard/Wrap quick pills, swipeable Spotlight Carousel (Tonight's Pick, 2026 Wrap & Holiday Classics), Obsidian Curated Mixes & collapsible Top 20 Chartbusters glass container\n- Interactive 6-Chapter Feature Tour: Full-screen swipeable tour over Settings/Profile & first launch showcasing 3D Stage Tilt, Live DJ Blend, Karaoke Seek, Studio DSP, Story Studio, Live Jam & Time Capsules\n- Pro Studio Visualizer Mode: 4-mode console (Spectrum, Reticle Oscilloscope Wave, Orbital Harmonic Core & Backlit Dual Analog VU) with live LOW/MID/HI telemetry and tactile Tube Warmth / Karaoke Cut switches\n- Editorial Artist Detail Redesign: Dynamic ambient artwork backdrop, horizontal frosted tab pills, Hero Shuffle/Radio/Top Fans bar & expandable bio\n- Podcast Broadcast Hub & Obsidian Listener Profile: Dynamic top-episode soundwave hero, clean genre rail, Creator Spotlight card, framed Listener Pass, 2x2 telemetry bento grid & Cloud Vault controls",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.13.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.13.apk",
     "patches": [
         {
-            "fromVersionCode": 12,
-            "fromVersion": "1.0.11",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v12_to_v13.patch",
-            "patchSha256": "15c27b6c9bc89f33534870181262a73dc59e0d68be02b71f144e736cf775bb65",
-            "patchSizeBytes": 5178374,
-            "patchSizeLabel": "4.94 MB"
+            "fromVersionCode": 13,
+            "fromVersion": "1.0.12",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v13_to_v14.patch",
+            "patchSha256": "21674d64ead7072ad153f840ffbb4ec8d3fb60ecbea35f5e99fcd64c2fc250b4",
+            "patchSizeBytes": 5203175,
+            "patchSizeLabel": "4.96 MB"
         },
         {
             "fromVersionCode": 9,
             "fromVersion": "1.0.8",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v13.patch",
-            "patchSha256": "d59b8a03cd2b48f505911344d37d13f2bae87fe1e5b7c1cc88c25187e1530a13",
-            "patchSizeBytes": 6234657,
-            "patchSizeLabel": "5.95 MB"
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v14.patch",
+            "patchSha256": "be5e797ecc10bb8144f3c3c7b28b000bdf47e30c4e60fddb1816c2fab839d19f",
+            "patchSizeBytes": 6261894,
+            "patchSizeLabel": "5.97 MB"
         }
     ]
 }
