@@ -1,40 +1,48 @@
 {
-    "version": "1.0.14",
-    "versionCode": 15,
+    "version": "1.0.15",
+    "versionCode": 16,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.14 (Beta) - Background UI Sync (SDUI), Home Stage & 5-Screen Overhaul",
-    "sizeBytes": 14531128,
-    "sizeLabel": "13.86 MB",
+    "title": "A1 Swaara v1.0.15 (Beta) - Clean Editorial Home & Full-Bleed Art Shelves",
+    "sizeBytes": 14514744,
+    "sizeLabel": "13.84 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "5e3c9b43766bdb5a70e80ddc337ae1b356ae6707b1ca77d362c33dec3e623e6e",
-    "changelog": "- Zero-Permission Background UI Sync (SDUI): Dynamically hydrates and refreshes Home accents, badges, promo cards, remote mixes, and section ordering from ui_config.json without requiring an APK reinstall\n- Home Stage Redesign: Living ambient artwork backdrop, frosted header chrome, unified Music/Podcasts bar with quick social pills, swipeable Spotlight Carousel, Obsidian Curated Mixes & collapsible Top 20 Chartbusters\n- Interactive 6-Chapter Feature Tour, Pro Studio Visualizer Mode (Spectrum, Oscilloscope Wave, Orbital Core & Dual Analog VU), Editorial Artist Detail, Podcast Broadcast Hub & Obsidian Listener Profile",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.14.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.14.apk",
+    "sha256": "85f665e868236f58730c6443fbb906290d2a17c3bd4ce77ae807e2d3670b2829",
+    "changelog": "- Clean Editorial Home Screen: Borderless cover art shelves, refined typography, underline Music/Podcasts tabs, high-contrast language pills, and bare Top 20 Chartbusters list without decorative card clutter\n- Zero-Permission Background UI Sync (SDUI): Remotely refreshes Home theme accents, promo hero cards, custom mixes, and section order via ui_config.json\n- Includes Interactive 6-Chapter Feature Tour, Pro Studio Visualizer Mode (Spectrum, Wave, Orbital Core & Analog VU), Editorial Artist Detail, Podcast Hub & Obsidian Listener Profile",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.15.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.15.apk",
     "patches": [
+        {
+            "fromVersionCode": 15,
+            "fromVersion": "1.0.14",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v15_to_v16.patch",
+            "patchSha256": "66c7b90f21e6d582a168b48267a6c48b836aad0bf5a150bfe95f7ca4c7a2e122",
+            "patchSizeBytes": 5158269,
+            "patchSizeLabel": "4.92 MB"
+        },
         {
             "fromVersionCode": 14,
             "fromVersion": "1.0.13",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v14_to_v15.patch",
-            "patchSha256": "afe3dae6b769f05918cd1fdd0e8e7bb38891851ddbd8e6a363c233e646e5d603",
-            "patchSizeBytes": 5162903,
-            "patchSizeLabel": "4.92 MB"
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v14_to_v16.patch",
+            "patchSha256": "8fa2b47dff36ad8fdb45461476eb4b5ccc078ff7878dc388e499275726e864cb",
+            "patchSizeBytes": 5152585,
+            "patchSizeLabel": "4.91 MB"
         },
         {
             "fromVersionCode": 13,
             "fromVersion": "1.0.12",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v13_to_v15.patch",
-            "patchSha256": "a2e86e86693bd0d1989bba2f3155e0f72d5f5852a3731c2138f62ab11b6590ed",
-            "patchSizeBytes": 5211747,
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v13_to_v16.patch",
+            "patchSha256": "29a71804464e5a9c97c2ef63a9cb568be95b191a75668710b372e07b22a0f3cf",
+            "patchSizeBytes": 5209083,
             "patchSizeLabel": "4.97 MB"
         },
         {
             "fromVersionCode": 9,
             "fromVersion": "1.0.8",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v15.patch",
-            "patchSha256": "75e61cbd2ed409d56b55eccd0074a975eeb201cf21eddc121737e8a86e99666b",
-            "patchSizeBytes": 6271712,
-            "patchSizeLabel": "5.98 MB"
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v16.patch",
+            "patchSha256": "f3aa31d4ebf93ba43bcdf8c8e57f011c81ec82c1e127da1b3d9730e3de076e24",
+            "patchSizeBytes": 6264556,
+            "patchSizeLabel": "5.97 MB"
         }
     ]
 }
