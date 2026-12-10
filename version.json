@@ -1,32 +1,40 @@
 {
-    "version": "1.0.13",
-    "versionCode": 14,
+    "version": "1.0.14",
+    "versionCode": 15,
     "minRequiredVersion": "1.0",
     "forceUpdate": false,
-    "title": "A1 Swaara v1.0.13 (Beta) - Home Stage Overhaul, Interactive Feature Tour & UI Redesign",
-    "sizeBytes": 14514737,
-    "sizeLabel": "13.84 MB",
+    "title": "A1 Swaara v1.0.14 (Beta) - Background UI Sync (SDUI), Home Stage & 5-Screen Overhaul",
+    "sizeBytes": 14531128,
+    "sizeLabel": "13.86 MB",
     "minAndroid": "Android 6.0+ (API 23)",
-    "sha256": "476e2121d4e67f85356d985b0d8c821d15489ce82b99ff176bfd9a889e26f0de",
-    "changelog": "- Home Stage Redesign: Living ambient artwork backdrop, frosted header actions (Sync, Notifications, Search), unified Music/Podcasts segmented bar with Live Jam/Leaderboard/Wrap quick pills, swipeable Spotlight Carousel (Tonight's Pick, 2026 Wrap & Holiday Classics), Obsidian Curated Mixes & collapsible Top 20 Chartbusters glass container\n- Interactive 6-Chapter Feature Tour: Full-screen swipeable tour over Settings/Profile & first launch showcasing 3D Stage Tilt, Live DJ Blend, Karaoke Seek, Studio DSP, Story Studio, Live Jam & Time Capsules\n- Pro Studio Visualizer Mode: 4-mode console (Spectrum, Reticle Oscilloscope Wave, Orbital Harmonic Core & Backlit Dual Analog VU) with live LOW/MID/HI telemetry and tactile Tube Warmth / Karaoke Cut switches\n- Editorial Artist Detail Redesign: Dynamic ambient artwork backdrop, horizontal frosted tab pills, Hero Shuffle/Radio/Top Fans bar & expandable bio\n- Podcast Broadcast Hub & Obsidian Listener Profile: Dynamic top-episode soundwave hero, clean genre rail, Creator Spotlight card, framed Listener Pass, 2x2 telemetry bento grid & Cloud Vault controls",
-    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.13.apk",
-    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.13.apk",
+    "sha256": "5e3c9b43766bdb5a70e80ddc337ae1b356ae6707b1ca77d362c33dec3e623e6e",
+    "changelog": "- Zero-Permission Background UI Sync (SDUI): Dynamically hydrates and refreshes Home accents, badges, promo cards, remote mixes, and section ordering from ui_config.json without requiring an APK reinstall\n- Home Stage Redesign: Living ambient artwork backdrop, frosted header chrome, unified Music/Podcasts bar with quick social pills, swipeable Spotlight Carousel, Obsidian Curated Mixes & collapsible Top 20 Chartbusters\n- Interactive 6-Chapter Feature Tour, Pro Studio Visualizer Mode (Spectrum, Oscilloscope Wave, Orbital Core & Dual Analog VU), Editorial Artist Detail, Podcast Broadcast Hub & Obsidian Listener Profile",
+    "downloadUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/A1_Swaara_v1.0.14.apk",
+    "mirrorDownloadUrl": "https://raw.githubusercontent.com/VarshuDev/A1Swaara_apk/beta/A1_Swaara_v1.0.14.apk",
     "patches": [
+        {
+            "fromVersionCode": 14,
+            "fromVersion": "1.0.13",
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v14_to_v15.patch",
+            "patchSha256": "afe3dae6b769f05918cd1fdd0e8e7bb38891851ddbd8e6a363c233e646e5d603",
+            "patchSizeBytes": 5162903,
+            "patchSizeLabel": "4.92 MB"
+        },
         {
             "fromVersionCode": 13,
             "fromVersion": "1.0.12",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v13_to_v14.patch",
-            "patchSha256": "21674d64ead7072ad153f840ffbb4ec8d3fb60ecbea35f5e99fcd64c2fc250b4",
-            "patchSizeBytes": 5203175,
-            "patchSizeLabel": "4.96 MB"
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v13_to_v15.patch",
+            "patchSha256": "a2e86e86693bd0d1989bba2f3155e0f72d5f5852a3731c2138f62ab11b6590ed",
+            "patchSizeBytes": 5211747,
+            "patchSizeLabel": "4.97 MB"
         },
         {
             "fromVersionCode": 9,
             "fromVersion": "1.0.8",
-            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v14.patch",
-            "patchSha256": "be5e797ecc10bb8144f3c3c7b28b000bdf47e30c4e60fddb1816c2fab839d19f",
-            "patchSizeBytes": 6261894,
-            "patchSizeLabel": "5.97 MB"
+            "patchUrl": "https://github.com/VarshuDev/A1Swaara_apk/raw/beta/patches/patch_v9_to_v15.patch",
+            "patchSha256": "75e61cbd2ed409d56b55eccd0074a975eeb201cf21eddc121737e8a86e99666b",
+            "patchSizeBytes": 6271712,
+            "patchSizeLabel": "5.98 MB"
         }
     ]
 }
